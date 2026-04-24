@@ -1,0 +1,6 @@
+[  8%] Linking CXX executable "C:\Users\Lovish\Desktop\DAA project\bin\DAA_Pathfinder.exe"
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/13.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file C:\Users\Lovish\Desktop\DAA project\bin\DAA_Pathfinder.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make[2]: *** [CMakeFiles\DAA_Pathfinder.dir\build.make:190: C:/Users/Lovish/Desktop/DAA project/bin/DAA_Pathfinder.exe] Error 1
+mingw32-make[1]: *** [CMakeFiles\Makefile2:89: CMakeFiles/DAA_Pathfinder.dir/all] Error 2
+mingw32-make: *** [Makefile:90: all] Error 2
