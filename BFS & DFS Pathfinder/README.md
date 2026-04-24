@@ -1,4 +1,4 @@
-# BFS & DFS Map Pathfinder — DAA College Project
+# BFS & DFS Map Pathfinder — Competitve Coding College Project
 
 A C++ application that loads **real OpenStreetMap data** and lets you visually compare **Breadth-First Search** vs **Depth-First Search** pathfinding on an actual road network.
 
@@ -6,7 +6,7 @@ A C++ application that loads **real OpenStreetMap data** and lets you visually c
 
 ## 🗂️ Project Structure
 ```
-DAA project/
+Competitive Coding project/
 ├── CMakeLists.txt          ← Build system
 ├── build.bat               ← One-click Windows build
 ├── download_map.bat        ← Downloads real map from OpenStreetMap
@@ -45,7 +45,7 @@ Verify with: `g++ --version`
 3. Extract and **rename the folder to `SFML`**
 4. Place it inside the project root:
    ```
-   DAA project/
+  Compeitive Coding project/
    └── SFML/
        ├── include/
        ├── lib/
@@ -70,8 +70,8 @@ The executable is created at `bin\DAA_Pathfinder.exe`.
 ## ▶️ Running
 
 ```bat
-bin\DAA_Pathfinder.exe           ← Real map mode (needs data\map.osm)
-bin\DAA_Pathfinder.exe --demo   ← Demo grid mode (no map needed)
+bin\CC_Pathfinder.exe           ← Real map mode (needs data\map.osm)
+bin\CC_Pathfinder.exe --demo   ← Demo grid mode (no map needed)
 ```
 
 ### Controls
